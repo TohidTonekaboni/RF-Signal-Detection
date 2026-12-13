@@ -4,6 +4,7 @@
 # core numerics and data
 numpy>=2.0
 scipy>=1.13
+h5py>=3.10             # raw DeepSig I/Q recordings
 pandas>=2.2
 pyarrow>=15            # optional Parquet tables (CSV.gz is used if missing)
 pillow>=10

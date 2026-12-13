@@ -5,6 +5,8 @@ external_test/
 runs/
 /**/__pycache__
 logs/dataset_hard/
+logs/regression_evaluation/
+logs/regression_inference/
 autolabeling/mobile_sam.pt
 /**/.DS_Store
 deepsig/
